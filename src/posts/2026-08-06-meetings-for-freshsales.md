@@ -3,6 +3,7 @@ title: Meeting Helper, logging client meetings without thinking about it
 description: An extension that logs finished meetings to our CRM automatically and handles notes and follow-up right on Google Meet's goodbye screen.
 date: 2026-08-06
 kind: making
+question: "Can client meetings log themselves in our CRM?"
 topics: [team]
 updated: 2026-10-05
 series: Tools for my team

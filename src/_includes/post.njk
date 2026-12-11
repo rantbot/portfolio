@@ -28,6 +28,13 @@ layout: base.njk
       </figure>
       {%- endif %}
 
+      {%- if question %}
+      <aside class="tldr question" aria-label="The question">
+        <p class="eyebrow strong">The question</p>
+        <p class="question-text serif">{{ question }}</p>
+      </aside>
+      {%- endif %}
+
       {%- if tldr %}
       <aside class="tldr" aria-label="In short">
         <p class="eyebrow strong">In short</p>

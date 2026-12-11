@@ -30,6 +30,7 @@ content:
       - { name: draft, label: Draft, type: boolean, default: true, description: "Turn off and save to publish" }
       - { name: description, label: Summary, type: text, required: true, description: "One or two sentences. Shows under the title and in search results." }
       - { name: tldr, label: In short, type: text, description: "Optional plain answer at the top of the post" }
+      - { name: question, label: The question, type: string, description: "For experiments, what it is trying to find out, shown at the top" }
       - { name: series, label: Series, type: string, description: "Posts with the same series name link to each other" }
       - name: topics
         label: Topics

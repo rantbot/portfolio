@@ -3,6 +3,7 @@ title: Qualifier, moving a sales lead forward with one emoji
 description: A Slack app that turns a checkmark on an inbound opportunity into a qualified deal in our CRM, and helps me prepare for the meetings that follow.
 date: 2026-10-05
 kind: making
+question: "Can Claude qualify a lead as well as we would?"
 topics: [team]
 series: Tools for my team
 meta: Slack app

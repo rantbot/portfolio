@@ -30,6 +30,10 @@ eleventyExcludeFromCollections: true
 {%- for o in cs.outcomes %}
 - Outcome: {{ o | safe }}{% endfor %}
 {%- endif %}
+{%- if d.question %}
+
+The question: {{ d.question | safe }}
+{%- endif %}
 {%- if d.tldr %}
 
 In short: {{ d.tldr | safe }}

@@ -4,6 +4,7 @@ seo_title: Pipeline Health, a sales pipeline grade · Ran Craycraft
 description: A bar in our CRM that forecasts what the pipeline you're looking at will deliver against budget, and names the deals to work on.
 date: 2026-09-22
 kind: making
+question: "Can a deals view forecast what we’ll book?"
 skill: pipeline-health
 topics: [team]
 updated: 2026-10-06

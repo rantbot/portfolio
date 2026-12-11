@@ -4,7 +4,7 @@ description: Why I spend some of my week building small tools for the people I w
 date: 2026-07-21
 kind: writing
 topics: [ai]
-updated: 2026-10-06
+updated: 2026-12-11
 series: Tools for my team
 image: /assets/images/experiments/building-tools-for-my-team.png
 image_alt: Illustrations of the tools in this series
@@ -28,9 +28,10 @@ The only way I know to find out what better looks like is to build things, watch
 Every experiment has the same few rules.
 
 - It solves a problem someone on the team actually has.
-- It asks one honest question, like "does anyone click this twice?" or "is the brief good enough that you stop doing your own research?"
+- It leads with one honest question, like "does anyone click this twice?" or "is the brief good enough that you stop doing your own research?" The question is the first thing people see, before the name.
 - It counts anonymously whether people use it, so the answer comes from behavior rather than politeness.
 - It changes nothing until a person says yes.
+- It has a check-in about 90 days out, when I decide whether to keep going, stop, or make it permanent.
 
 ## How I build them
 
@@ -40,7 +41,7 @@ Over a couple of months, the experiments got more ambitious. The first, Email Ze
 
 ## Where it stands
 
-Our internal catalog now holds 29 experiments, and dozens of people at thoughtbot are using them. Some are in daily use. Some are probably the wrong shape and will be thrown away. Both outcomes are useful.
+Our internal catalog now holds more than 30 experiments, and dozens of people at thoughtbot are using them. Some are in daily use. Some are probably the wrong shape and will be thrown away. Both outcomes are useful.
 
 The posts in this series are in the order I built them, so you can watch them grow. Each one covers a single experiment, what it does, why I built it, and what it taught me.
 

@@ -4,6 +4,7 @@ description: A simpler alternative to Slides and PowerPoint. Drop in or paste a 
 date: 2026-10-08
 updated: 2026-10-14
 kind: making
+question: "Do Markdown decks beat building slides by hand?"
 topics: [team]
 series: Tools for my team
 meta: Presentation tool

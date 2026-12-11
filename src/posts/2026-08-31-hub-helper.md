@@ -3,6 +3,7 @@ title: Hub Helper, small fixes for the reports we read every week
 description: Sorting, filters, color bands, and a one-click weekly review for the utilization and delivery reports in our internal app.
 date: 2026-08-31
 kind: making
+question: "Do these thresholds match how we read utilization?"
 topics: [team]
 updated: 2026-10-05
 series: Tools for my team
