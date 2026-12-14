@@ -1,5 +1,5 @@
 ---
-title: "Wish You Were Here, a travel registry where guests give a moment of the trip"
+title: "Wish You Were Here, a travel registry with video thank you postcards"
 description: "A registry for honeymoons and big trips. Guests give to a dinner, a boat day, or a sunset, leave a sealed note, and get a postcard back from that exact spot."
 date: 2026-12-13
 kind: making
