@@ -1,7 +1,7 @@
 ---
 title: Helping turn around the organization behind the Ruby ecosystem
 description: I joined Ruby Central’s board during a financial, legal, and community crisis. As President, I helped stabilize the nonprofit behind Ruby’s critical infrastructure.
-tldr: "I joined Ruby Central’s board in January 2026, during a financial, legal, and community crisis, and became its President. Ruby Central runs infrastructure that GitHub, Shopify, Stripe, Gusto, and many more depend on. In less than a year, the Ruby Alliance and a leaner, volunteer working board returned it to financial stability. In December we signed a mutual release with André Arko that ended our dispute. The organization came through a security attack on the Ruby gem ecosystem, and its governance is on firmer ground."
+tldr: "I joined Ruby Central’s board in January 2026, during a financial, legal, and community crisis, and became its President. Ruby Central runs infrastructure that GitHub, Shopify, Stripe, Gusto, and many more depend on. In less than a year, the Ruby Alliance and a leaner, volunteer working board returned it to financial stability. In December we signed a mutual release with André Arko that ended our dispute. The organization came through a security attack on the Ruby gem ecosystem, modernized its bylaws, and established clear governance."
 date: 2026-10-05
 updated: 2026-12-13
 led: community
@@ -17,7 +17,7 @@ case_study:
     - Financially stable, through the Ruby Alliance and operational efficiencies
     - Ended the dispute with André Arko through a signed mutual release
     - Came through a security attack on the Ruby gem ecosystem
-    - A volunteer working board and modernized governance
+    - Modernized bylaws and established governance, with a volunteer working board
 tone: "#E6DED8"
 ink: "#3B231C"
 cover_kicker: Ruby Central
@@ -100,15 +100,15 @@ Ruby Central navigated the attack and came through it. For an organization still
 
 ## Rules that last
 
-Fixing the money and the legal exposure would only matter if the organization was built to avoid the same problems next time. So we’ve been modernizing how Ruby Central is governed, starting with its bylaws.
+Fixing the money and the legal exposure would only matter if the organization was built to avoid the same problems next time. So we modernized how Ruby Central is governed. In June 2026, we put [new bylaws](https://rubycentral.org/content/files/2026/06/Ruby-Central-Bylaws--2026.06.05-.pdf) in place and established clear governance for how the organization makes decisions.
 
-The work focuses on making fiduciary responsibility clear, strengthening financial oversight, and spelling out what officers and committees are responsible for. We’ve worked on staggered board terms so the board doesn’t turn over all at once, on safeguards against conflicts of interest, and on clearer relationships between Ruby Central and the technical communities it serves.
+That work made fiduciary responsibility clear, strengthened financial oversight, and spelled out what officers and committees are responsible for. We also worked on staggered board terms so the board doesn’t turn over all at once, on safeguards against conflicts of interest, and on clearer relationships between Ruby Central and the technical communities it serves.
 
 One distinction mattered to me more than most. Community participation should be meaningful, without creating competing centers of legal authority. Steering committees can advise, organize, and contribute a great deal. The board keeps responsibility for the nonprofit’s finances, its legal obligations, and its decisions as an institution. When everyone knows where that line is, people can contribute without wondering who’s really in charge.
 
 ## Where things stand
 
-Less than a year after I joined the board, Ruby Central is financially stable, thanks to the Ruby Alliance and a leaner way of operating. The dispute with André is over, settled with a signed mutual release. The organization came through a security attack on the infrastructure it runs. And its governance is on firmer ground, with a working board and clearer rules about who is responsible for what.
+Less than a year after I joined the board, Ruby Central is financially stable, thanks to the Ruby Alliance and a leaner way of operating. The dispute with André is over, settled with a signed mutual release. The organization came through a security attack on the infrastructure it runs. And it has modernized bylaws and established governance, with a working board and clear rules about who is responsible for what.
 
 The work on the infrastructure itself kept going through all of it. The RubyGems.org team moved to a follow-the-sun on-call rotation and grew its runbooks from nine to 72. RubyGems and Bundler became part of Ruby Core. Security engineers in residence, funded by an Alpha-Omega grant, are scanning the most-used gems for vulnerabilities. In October we relaunched the open source changelog so people can see that work again. And RubyConf 2027 is set for Portland, Oregon, May 24 to 26.
 
