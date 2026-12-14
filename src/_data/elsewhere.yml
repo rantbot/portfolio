@@ -1,6 +1,13 @@
 # Essays published on other sites. They link to the original.
 # Newest first. topics use the keys in writing_topics in site.yml.
 
+- title: An agreement with André, and what’s next
+  topics: [ruby, community]
+  url: https://rubycentral.org/news/an-agreement-and-whats-next/
+  date: 2026-12-11
+  publication: Ruby Central
+  summary: Ruby Central and André Arko signed a mutual release that ends our dispute. How we got there, and what comes next for Ruby Central.
+
 - title: Who’s reading the code your AI writes?
   topics: [ai, consulting]
   url: https://thoughtbot.com/blog/who-s-reading-the-code-your-ai-writes

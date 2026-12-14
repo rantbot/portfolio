@@ -1,9 +1,9 @@
 ---
 title: Helping turn around the organization behind the Ruby ecosystem
-description: I joined Ruby Central’s board during a financial, legal, and community crisis. As President, I helped return it to financial stability.
-tldr: "I joined Ruby Central’s board in January 2026, during a financial, legal, and community crisis, and became its President. In less than a year, the Ruby Alliance and a leaner, volunteer working board returned it to financial stability. The legal threat was resolved, the organization came through a security attack on the Ruby gem ecosystem, and its governance is on firmer ground."
+description: I joined Ruby Central’s board during a financial, legal, and community crisis. As President, I helped stabilize the nonprofit behind Ruby’s critical infrastructure.
+tldr: "I joined Ruby Central’s board in January 2026, during a financial, legal, and community crisis, and became its President. Ruby Central runs infrastructure that GitHub, Shopify, Stripe, Gusto, and many more depend on. In less than a year, the Ruby Alliance and a leaner, volunteer working board returned it to financial stability. In December we signed a mutual release with André Arko that ended our dispute. The organization came through a security attack on the Ruby gem ecosystem, and its governance is on firmer ground."
 date: 2026-10-05
-updated: 2026-10-12
+updated: 2026-12-13
 led: community
 case_study:
   organization: Ruby Central
@@ -15,7 +15,7 @@ case_study:
   team: Fellow board members, staff, sponsors, and volunteers
   outcomes:
     - Financially stable, through the Ruby Alliance and operational efficiencies
-    - The legal threat against the organization resolved
+    - Ended the dispute with André Arko through a signed mutual release
     - Came through a security attack on the Ruby gem ecosystem
     - A volunteer working board and modernized governance
 tone: "#E6DED8"
@@ -40,7 +40,7 @@ Getting to that stage took most of a year, and a lot of work that happened far f
 
 ## An organization everyone leans on
 
-Ruby Central does work that most Ruby developers rely on without thinking about it. It runs RubyGems.org, where Ruby’s packages are published and installed, and it puts on RubyConf.
+Ruby Central does work that most Ruby developers rely on without thinking about it. It runs RubyGems.org, where Ruby’s packages are published and installed, and it puts on RubyConf. RubyGems.org handles more than a billion requests a day. GitHub, Shopify, Stripe, Gusto, and many more companies build on Ruby, and they install their gems from infrastructure a small nonprofit keeps running.
 
 When I first talked with Ruby Central about joining its board, in late 2025, the organization was in the middle of a public controversy. People were arguing about the stewardship of RubyGems and Bundler, about who had access to which repositories, and about how decisions were being made.
 
@@ -84,7 +84,11 @@ I also didn’t want us to hide behind that principle. Some of the criticism poi
 
 I pushed for urgency, and for talking to people directly. Lawyers and public statements have their place, but they don’t rebuild trust between people on their own. Conversations do.
 
-The legal threat is now resolved, and with it, one of the biggest sources of uncertainty hanging over the organization.
+In the end, it came down to a few people talking honestly. Brandon Weaver, a fellow board member, and I kept talking directly with André Arko, one of the former maintainers, including in person in San Francisco during SF Ruby. Those conversations produced a short statement both sides could sign. On December 11, 2026, [I shared](https://rubycentral.org/news/an-agreement-and-whats-next/) that André and Ruby Central had signed a mutual release, and that our dispute was over.
+
+We got there without pointing fingers. André was straight with us and willing to meet us halfway, and I said so publicly. I also said something I believe just as strongly. Our disagreement doesn’t change the work André and the other maintainers put into Bundler and RubyGems. Those tools are in the shape they’re in because of them.
+
+The community had waited a long time for that news, and for most of the wait we couldn’t say much. That was one of the hardest parts. Ending the dispute removed one of the biggest sources of uncertainty hanging over the organization.
 
 ## When the attack came
 
@@ -104,7 +108,9 @@ One distinction mattered to me more than most. Community participation should be
 
 ## Where things stand
 
-Less than a year after I joined the board, Ruby Central is financially stable, thanks to the Ruby Alliance and a leaner way of operating. The legal threat is resolved. The organization came through a security attack on the infrastructure it runs. And its governance is on firmer ground, with a working board and clearer rules about who is responsible for what.
+Less than a year after I joined the board, Ruby Central is financially stable, thanks to the Ruby Alliance and a leaner way of operating. The dispute with André is over, settled with a signed mutual release. The organization came through a security attack on the infrastructure it runs. And its governance is on firmer ground, with a working board and clearer rules about who is responsible for what.
+
+The work on the infrastructure itself kept going through all of it. The RubyGems.org team moved to a follow-the-sun on-call rotation and grew its runbooks from nine to 72. RubyGems and Bundler became part of Ruby Core. Security engineers in residence, funded by an Alpha-Omega grant, are scanning the most-used gems for vulnerabilities. In October we relaunched the open source changelog so people can see that work again. And RubyConf 2027 is set for Portland, Oregon, May 24 to 26.
 
 There’s more to do. We’re still finding the best ways for the community to take part, through steering committees and volunteering. And we’ve been exploring ideas that could help Ruby Central do more than react, like apprenticeships to bring new contributors in, individual memberships, and broader ways for companies to support the work.
 
