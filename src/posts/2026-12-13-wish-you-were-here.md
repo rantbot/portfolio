@@ -6,7 +6,7 @@ kind: making
 topics: [public]
 meta: Web app on Cloudflare
 image: /assets/images/projects/wish-you-were-here.jpg
-image_alt: "The Wish You Were Here homepage, with the headline We don't want more stuff. We want the trip of a lifetime, beside a sunset over the Amalfi Coast seen from a terrace table"
+image_alt: "A Wish You Were Here postcard of a couple laughing on a cliffside path above the Amalfi Coast, with a handwritten thank-you note and a stamp, held up against a sunset seen from a boat"
 tone: "#F4EFE8"
 ink: "#1F3328"
 cover_kicker: Wish You Were Here
