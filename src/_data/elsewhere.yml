@@ -1,6 +1,13 @@
 # Essays published on other sites. They link to the original.
 # Newest first. topics use the keys in writing_topics in site.yml.
 
+- title: 5 AI predictions for 2027, from 1,100 conversations with buyers
+  topics: [ai, consulting]
+  url: https://thoughtbot.com/blog/5-ai-predictions-for-2027-from-1-100-conversations-with-buyers
+  date: 2026-12-17
+  publication: thoughtbot blog
+  summary: What 1,100 conversations with leaders in healthcare, fintech, and insurance say about AI and software in 2027, and what to do about each shift.
+
 - title: An agreement with André, and what’s next
   topics: [ruby, community]
   url: https://rubycentral.org/news/an-agreement-and-whats-next/
