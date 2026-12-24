@@ -5,9 +5,8 @@ seo_title: Ran Craycraft · Founder and executive who builds businesses
 ---
 {%- from "icons.njk" import icon %}
 <section class="hero">
-  <h1 class="hero-title serif">{{ site.headline }}</h1>
+  <h1 class="hero-title serif">{{ site.headline | breakBefore(site.headline_breaks) | safe }}</h1>
   <div class="grid hero-body">
-    <div class="rail hero-portrait"><img src="/assets/images/ran-craycraft-small.jpg" alt="Ran Craycraft, smiling, in a black t-shirt" width="480" height="600"></div>
     <div class="span-main hero-text">
       <p class="lede serif">{{ site.intro | orgLinks(site.org_links) | safe }}</p>
       <p class="hero-more"><a href="/work/" class="button">Let’s work together</a><a href="/about/" class="arrow-link">How did I get here?</a></p>

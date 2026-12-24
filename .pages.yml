@@ -117,6 +117,7 @@ content:
       - { name: employer, label: Employer, type: string }
       - { name: employer_url, label: Employer website, type: string }
       - { name: headline, label: Homepage headline, type: text }
+      - { name: headline_breaks, label: Start a new headline line before, type: string, list: true }
       - { name: intro, label: Homepage introduction, type: text }
       - { name: now, label: "What I do now (AI tools only, not on the page)", type: text }
       - { name: invitation, label: Closing invitation, type: text }

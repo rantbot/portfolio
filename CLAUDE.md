@@ -78,7 +78,7 @@ The homepage leads with executive value. The carousel opens with three featured 
 
 ## Homepage hero
 
-The headline, then a small portrait in the rail beside the intro and two buttons. The hero leaves about 150px at the bottom of the screen so the first row of logos shows before anyone scrolls (Ran's call, December 2026). Check that at 1280 by 728 when changing its text or spacing. On phones the portrait sits beside the stacked buttons. The portrait is `ran-craycraft-small.jpg`, a 480px copy of the About photo, so replace both together. `now` in `site.yml` no longer shows on the page and only feeds `llms.txt`.
+Design, composition, and typography first (Ran's call, December 2026). The headline is set very large with one thought per line, the buttons sit at the lower left, and the intro at the lower right (columns 7 to 12). The line breaks come from `headline_breaks` in `site.yml`, a list of phrases that each start a new line, so update it when the headline is reworded. No photo of Ran here, he tried one and didn't want it above the fold (December 2026). The hero leaves about 150px at the bottom of the screen so the first row of logos shows before anyone scrolls (Ran's call, December 2026). Check that at 1280 by 728 when changing its text or spacing. `now` in `site.yml` no longer shows on the page and only feeds `llms.txt`.
 
 ## Editing copy on the live site
 

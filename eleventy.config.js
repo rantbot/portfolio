@@ -176,6 +176,12 @@ export default function (eleventyConfig) {
   });
   // Turns the first mention of each name in a plain sentence into a link, for intros kept as plain text in site.yml.
   // The links carry data-autolink so the inline editor can still edit the sentence.
+  // Starts a new line before each phrase. The space stays in front of the break, so the text still reads as one sentence for search engines, screen readers and the on-page editor.
+  eleventyConfig.addFilter("breakBefore", (text, phrases = []) => {
+    let out = String(text || "").replace(/&/g, "&amp;").replace(/</g, "&lt;");
+    for (const p of phrases || []) out = out.replace(` ${p}`, ` <br>${p}`);
+    return out;
+  });
   eleventyConfig.addFilter("orgLinks", (text, links = {}) => {
     let out = String(text || "").replace(/&/g, "&amp;").replace(/</g, "&lt;");
     for (const [name, url] of Object.entries(links)) {
