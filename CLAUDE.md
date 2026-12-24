@@ -80,6 +80,10 @@ The homepage leads with executive value. The carousel opens with three featured 
 
 Design, composition, and typography first (Ran's call, December 2026). The headline is set very large with one thought per line, the buttons sit at the lower left, and the intro at the lower right (columns 7 to 12). The line breaks come from `headline_breaks` in `site.yml`, a list of phrases that each start a new line, so update it when the headline is reworded. No photo of Ran here, he tried one and didn't want it above the fold (December 2026). The hero leaves about 150px at the bottom of the screen so the first row of logos shows before anyone scrolls (Ran's call, December 2026). Check that at 1280 by 728 when changing its text or spacing. `now` in `site.yml` no longer shows on the page and only feeds `llms.txt`.
 
+## Latest on the homepage
+
+The newest piece leads large, the next three sit side by side, then a feed follows (Ran's call, December 2026, because a plain "Earlier" list hid the work). Making pieces are large pictures in pairs, 3:2, with only a title and date. Writing pieces are full-width bands with the title in large serif. The `feedRows` filter in `eleventy.config.js` builds the rows, three full pairs and up to three essays, so a piece can land a spot or two out of date order. On phones each pair swipes sideways. A Making piece with a strong photo as its cover does the most here.
+
 ## Editing copy on the live site
 
 Ran edits words directly on the page. Visiting any page with `?edit` at the end of the address turns on an edit bar for that browser, and `?edit=off` turns it off. Visitors never load the editor, because `site.js` only imports `assets/js/edit.js` once that flag is set.

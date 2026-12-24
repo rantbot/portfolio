@@ -52,7 +52,7 @@ seo_title: Ran Craycraft · Founder and executive who builds businesses
     <p class="section-note">Some of my recent ideas, experiments, and essays</p>
     <p class="section-links"><a href="/writing/" class="arrow-link">Writing</a><a href="/making/" class="arrow-link">Making</a></p>
   </div>
-  {%- set items = collections.posts | stream(elsewhere) | limit(11) %}
+  {%- set items = collections.posts | stream(elsewhere) %}
 
   {#- The newest piece leads, large -#}
   {%- set p = items[0] %}{% set size = "lead" %}
@@ -63,27 +63,34 @@ seo_title: Ran Craycraft · Founder and executive who builds businesses
     {%- for p in items.slice(1, 4) %}{% set size = "card" %}{% include "feed-card.njk" %}{% endfor %}
   </div>
 
-  {#- Then a quick list of what came before -#}
-  <div class="grid earlier">
-    <p class="rail eyebrow">Earlier</p>
-    <ol class="span-wide entries-feed">
-      {%- for p in items.slice(4) %}
-      {%- set making = p.data.kind == "making" %}
-      <li>
-        <a href="{{ p.url }}" class="line{% if making %} has-thumb{% endif %}">
-          <span class="line-main">
-            <span class="line-title serif">{{ p.data.title }}</span>
-          </span>
-          <span class="line-meta">
-            <span class="line-kind">{{ icon("making" if making else "writing", "icon kind-icon") }}{{ "Making" if making else "Writing" }}{% if p.external %} <span class="ext" aria-label="on the thoughtbot blog, opens the original">↗</span>{% endif %}</span>
-            <time datetime="{{ p.date | isoDate }}" data-relative>{{ p.date | dayMonth }}</time>
-          </span>
-          {%- if making %}<span class="line-thumb" aria-hidden="true">{% set ratio = "4 / 3" %}{% include "cover.njk" %}</span>{% endif %}
-        </a>
-      </li>
+  {#- Then the feed. Pictures two by two, essays as a line of type between them -#}
+  <div class="feed">
+    {%- for row in items.slice(4) | feedRows(3) %}
+    {%- if row.pair %}
+    <div class="duo">
+      {%- for p in row.pair %}
+      <a href="{{ p.url }}" class="piece piece-duo is-making">
+        <span class="media">{% set ratio = "3 / 2" %}{% include "cover.njk" %}</span>
+        <span class="piece-body">
+          <span class="piece-title serif">{{ p.data.title }}</span>
+          <span class="piece-kind">{{ icon("making", "icon kind-icon") }}Making<span class="dot">·</span><time datetime="{{ p.date | isoDate }}" data-relative>{{ p.date | dayMonth }}</time></span>
+        </span>
+      </a>
       {%- endfor %}
-    </ol>
+    </div>
+    {%- else %}
+    {%- set p = row.essay %}
+    <a href="{{ p.url }}" class="grid essay">
+      <span class="rail piece-kind">{{ icon("writing", "icon kind-icon") }}{{ p.data.publication if p.external else "Writing" }}{% if p.external %} <span class="ext" aria-label="opens the original">↗</span>{% endif %}<span class="dot">·</span><time datetime="{{ p.date | isoDate }}" data-relative>{{ p.date | dayMonth }}</time></span>
+      <span class="span-wide">
+        <span class="essay-title serif">{{ p.data.title }}</span>
+        <span class="essay-desc">{{ p.data.description }}</span>
+      </span>
+    </a>
+    {%- endif %}
+    {%- endfor %}
   </div>
+
   <div class="grid section-foot">
     <p class="span-wide"><a href="/writing/" class="arrow-link">All writing</a><a href="/making/" class="arrow-link">Everything I’ve made</a></p>
   </div>

@@ -74,44 +74,6 @@ document.querySelectorAll(".skill").forEach((skill) => {
   });
 });
 
-// Feed: on a mouse or trackpad, a Making piece's picture appears in the empty rail
-// beside the list, following the cursor up and down so it never covers the text.
-if (window.matchMedia("(hover: hover) and (pointer: fine) and (min-width: 821px)").matches) {
-  const peek = document.createElement("div");
-  peek.className = "peek";
-  peek.setAttribute("aria-hidden", "true");
-  document.body.appendChild(peek);
-  const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  let x = 0, y = 0, tx = 0, ty = 0, frame = 0;
-  const move = () => {
-    x += (tx - x) * (still ? 1 : 0.2);
-    y += (ty - y) * (still ? 1 : 0.2);
-    peek.style.translate = `${x}px ${y}px`;
-    frame = Math.abs(tx - x) + Math.abs(ty - y) > 0.5 ? requestAnimationFrame(move) : 0;
-  };
-  const place = (e, line) => {
-    const rail = line.closest(".grid").querySelector(".rail").getBoundingClientRect();
-    peek.style.width = `${Math.min(rail.width, 300)}px`;
-    const h = peek.offsetHeight || 200;
-    tx = rail.left;
-    ty = Math.min(Math.max(e.clientY - h / 2, 16), window.innerHeight - h - 16);
-    if (!frame) frame = requestAnimationFrame(move);
-  };
-  document.querySelectorAll(".line.has-thumb").forEach((line) => {
-    const thumb = line.querySelector(".line-thumb");
-    line.addEventListener("pointerenter", (e) => {
-      const wasOn = peek.classList.contains("on");
-      peek.innerHTML = thumb.innerHTML;
-      peek.querySelectorAll("img").forEach((img) => (img.loading = "eager"));
-      place(e, line);
-      if (!wasOn) { x = tx; y = ty; peek.style.translate = `${x}px ${y}px`; }
-      peek.classList.add("on");
-    });
-    line.addEventListener("pointermove", (e) => place(e, line));
-    line.addEventListener("pointerleave", () => peek.classList.remove("on"));
-  });
-}
-
 // Posts: the left and right arrow keys move to the older and newer post.
 // Ignored while typing, with a modifier key held, or inside something that scrolls sideways.
 const postNav = { ArrowLeft: document.querySelector('a[data-nav="older"]'), ArrowRight: document.querySelector('a[data-nav="newer"]') };

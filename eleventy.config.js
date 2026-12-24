@@ -182,6 +182,25 @@ export default function (eleventyConfig) {
     for (const p of phrases || []) out = out.replace(` ${p}`, ` <br>${p}`);
     return out;
   });
+  // Rows for the Latest feed. Pictures (Making) go two by two, and each essay (Writing) gets a band of its own after the pair it falls beside. It stops after a set number of full pairs, so a picture is never left without a partner.
+  eleventyConfig.addFilter("feedRows", (items, pairs = 3, essays = 3) => {
+    const rows = [];
+    let pair = [], held = [];
+    for (const p of items || []) {
+      if (p.data.kind === "making") pair.push(p);
+      else if (essays > 0) {
+        essays--;
+        if (pair.length) held.push({ essay: p });
+        else rows.push({ essay: p });
+      }
+      if (pair.length < 2) continue;
+      rows.push({ pair }, ...held);
+      pair = [];
+      held = [];
+      if (--pairs === 0) break;
+    }
+    return rows;
+  });
   eleventyConfig.addFilter("orgLinks", (text, links = {}) => {
     let out = String(text || "").replace(/&/g, "&amp;").replace(/</g, "&lt;");
     for (const [name, url] of Object.entries(links)) {
