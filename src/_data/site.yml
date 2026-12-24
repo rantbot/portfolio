@@ -17,6 +17,7 @@ employer_url: https://thoughtbot.com
 # Homepage introduction
 headline: I build businesses, launch products, and lead organizations through what’s next.
 intro: I’m a founder and executive who brings together product vision, commercial strategy, and operational leadership. I’ve led a $40 million business at AOL, built an award-winning consultancy, transformed operations at thoughtbot, and helped return Ruby Central to financial stability.
+# Not shown on the page. AI tools read it in llms.txt.
 now: I do my best work where there’s something ambitious to build, a business to transform, or a difficult problem worth solving.
 
 # Names that become links in the homepage intro, each to its Leading piece. Edit the words freely, the links follow the names.

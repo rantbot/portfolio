@@ -76,6 +76,10 @@ The wordmark is plain text, "Ran Craycraft" in Inter Tight Bold (self-hosted, so
 
 The homepage leads with executive value. The carousel opens with three featured leadership stories, set with `featured: 1`, `2` and `3` in front matter (thoughtbot, AOL, Wildebeest). Each has a `highlight`, one verified outcome with its years written into the sentence, shown on the card in place of the description. Only use outcomes Ran has confirmed. The Work together page separates leadership opportunities from selective consulting.
 
+## Homepage hero
+
+The headline, then a small portrait in the rail beside the intro and two buttons. The hero leaves about 150px at the bottom of the screen so the first row of logos shows before anyone scrolls (Ran's call, December 2026). Check that at 1280 by 728 when changing its text or spacing. On phones the portrait sits beside the stacked buttons. The portrait is `ran-craycraft-small.jpg`, a 480px copy of the About photo, so replace both together. `now` in `site.yml` no longer shows on the page and only feeds `llms.txt`.
+
 ## Editing copy on the live site
 
 Ran edits words directly on the page. Visiting any page with `?edit` at the end of the address turns on an edit bar for that browser, and `?edit=off` turns it off. Visitors never load the editor, because `site.js` only imports `assets/js/edit.js` once that flag is set.
