@@ -3,7 +3,7 @@ title: Helping turn around the organization behind the Ruby ecosystem
 description: I joined Ruby Central’s board during a financial, legal, and community crisis. As President, I helped stabilize the nonprofit behind Ruby’s critical infrastructure.
 tldr: "I joined Ruby Central’s board in January 2026, during a financial, legal, and community crisis, and became its President. Ruby Central runs infrastructure that GitHub, Shopify, Stripe, Gusto, and many more depend on. In less than a year, the Ruby Alliance and a leaner, volunteer working board returned it to financial stability. In December we signed a mutual release with André Arko that ended our dispute. The organization came through a security attack on the Ruby gem ecosystem, modernized its bylaws, and established clear governance."
 date: 2026-10-05
-updated: 2026-12-13
+updated: 2026-12-23
 led: community
 case_study:
   organization: Ruby Central
@@ -16,7 +16,7 @@ case_study:
   outcomes:
     - Financially stable, through the Ruby Alliance and operational efficiencies
     - Ended the dispute with André Arko through a signed mutual release
-    - Came through a security attack on the Ruby gem ecosystem
+    - Came through an attack on RubyGems.org, with sign-ups reopened in four days
     - Modernized bylaws and established governance, with a volunteer working board
 tone: "#E6DED8"
 ink: "#3B231C"
@@ -64,13 +64,15 @@ The idea goes further than a logo on a sponsor page. Members contribute money an
 
 We were careful about one thing in particular. The Alliance gives companies a real way to support Ruby without giving any single company control over Ruby Central or the infrastructure it runs. Sustainable support and good stewardship had to come together, or the whole thing would just trade one kind of risk for another.
 
-In May 2026, [thoughtbot](/leading/building-the-next-chapter-of-thoughtbot/) announced it was joining the Ruby Alliance. Today, the Alliance is one of the main reasons Ruby Central is financially stable.
+In May 2026, [thoughtbot](/leading/building-the-next-chapter-of-thoughtbot/) announced it was joining the Ruby Alliance. Gusto and Shopify are members too. Today, the Alliance is one of the main reasons Ruby Central is financially stable.
 
 ## A working board
 
 The other part of the answer was changing how Ruby Central runs.
 
 In June 2026, I described publicly where we were heading. Toward a volunteer working board, lower costs, and a focus on the programs that matter most. That meant cutting overhead we could live without. It meant a board whose members contribute directly to the work. It meant protecting the critical infrastructure and RubyConf while operating with fewer resources. It meant putting financial accountability and transparency at the center of our decisions. And it meant making room for volunteers and companies to contribute work as well as money.
+
+None of that was painless. We made hard cuts and renegotiated contracts, and some of the staff accepted pay cuts to help get us through. They kept RubyGems.org running and RubyConf alive the whole time, and they deserve a lot of the credit for where things ended up.
 
 Those efficiencies, together with the Alliance, are why Ruby Central is on stable footing today.
 
@@ -92,11 +94,15 @@ The community had waited a long time for that news, and for most of the wait we 
 
 ## When the attack came
 
-Along the way, the Ruby gem ecosystem was hit by a security attack.
+In May 2026, RubyGems.org was flooded with malicious packages.
 
 This is exactly the kind of moment Ruby Central exists for. Its job is to keep the infrastructure that distributes Ruby packages trustworthy, and an attack on the software supply chain goes straight at that trust. The packages that move through RubyGems.org end up in developers’ projects, in businesses, and in production systems around the world.
 
-Ruby Central navigated the attack and came through it. For an organization still rebuilding its finances and its credibility, it was a test of whether it could do the most important part of its job under pressure. It could.
+The team paused new sign-ups, removed more than 500 packages, and reopened registration four days later. Whoever was behind it also tried to get other people’s API keys, and we found no evidence that they succeeded.
+
+Then in July, a researcher reported a separate problem with older API keys. A fix shipped three days later. The team revoked every one of those legacy keys and notified the people affected.
+
+For an organization still rebuilding its finances and its credibility, it was a test of whether it could do the most important part of its job under pressure. It could.
 
 ## Rules that last
 
@@ -110,9 +116,11 @@ One distinction mattered to me more than most. Community participation should be
 
 Less than a year after I joined the board, Ruby Central is financially stable, thanks to the Ruby Alliance and a leaner way of operating. The dispute with André is over, settled with a signed mutual release. The organization came through a security attack on the infrastructure it runs. And it has modernized bylaws and established governance, with a working board and clear rules about who is responsible for what.
 
-The work on the infrastructure itself kept going through all of it. The RubyGems.org team moved to a follow-the-sun on-call rotation and grew its runbooks from nine to 72. RubyGems and Bundler became part of Ruby Core. Security engineers in residence, funded by an Alpha-Omega grant, are scanning the most-used gems for vulnerabilities. In October we relaunched the open source changelog so people can see that work again. And RubyConf 2027 is set for Portland, Oregon, May 24 to 26.
+The work on the infrastructure itself kept going through all of it. The RubyGems.org team moved to a follow-the-sun on-call rotation and grew its runbooks from nine to 72. RubyGems and Bundler became part of Ruby Core. Security engineers in residence, funded in part by an Alpha-Omega grant, are scanning 619 of the most important gems for vulnerabilities, and by October they were about halfway through. The RubyGems.org redesign is finished. In October we relaunched the open source changelog so people can see that work again. And RubyConf 2027 is set for Portland, Oregon, May 24 to 26. Sponsors have shown up for it, and we believe it will be the first sustainable conference Ruby Central has held in a long time.
 
-There’s more to do. We’re still finding the best ways for the community to take part, through steering committees and volunteering. And we’ve been exploring ideas that could help Ruby Central do more than react, like apprenticeships to bring new contributors in, individual memberships, and broader ways for companies to support the work.
+There’s more to do. Shopify’s four-year, $1 million commitment to Ruby Shield wrapped up in June, and steady footing only lasts if the support behind it does. We’re still finding the best ways for the community to take part, through steering committees and volunteering. Anyone can now [become a member](https://rubycentral.org/news/a-big-year-for-rc-and-how-you-can-help/), starting at $5 a month.
+
+In 2027, we want to expand the security scans to the top 1,000 gems, build native extensions on RubyGems.org so they don’t have to compile on every install, grow our mentorship program, and help fund regional meetups.
 
 ## What I believe now
 
